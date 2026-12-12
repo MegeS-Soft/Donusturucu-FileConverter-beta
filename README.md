@@ -1,153 +1,149 @@
-# Donusturucu-FileConverter v1.0-beta 🚀
+# Donusturucu-FileConverter v1.0-beta
 
 # EN English
 
-**Donusturucu-FileConverter** is a lightweight and user-friendly **desktop file conversion tool** designed to simplify everyday document conversion tasks.
+**Donusturucu-FileConverter** is a lightweight desktop tool built to make everyday file conversions straightforward and hassle-free.
 
-The application is currently in **Beta** and is actively being improved based on user feedback and future requirements.
-
----
-
-## ✨ Features
-
-- 📄 **CSV → Excel (XLSX)** conversion  
-- 📄 **PDF → Word (DOCX)** conversion  
-- 📊 Optional numeric formatting for Excel outputs  
-- 🖱️ Clean, simple, and user-friendly interface  
-- 📁 Drag & drop file support  
-- 🖥️ Windows desktop application (WinForms)
+It is currently in **Beta**, and I am actively refining it based on real-world use and feedback.
 
 ---
 
-## 🛠️ Supported Conversions
+## Features
 
-| Source File |  Target File  |
-|-------------|---------------|
-| CSV         | Excel (.xlsx) |
-| PDF         | Word (.docx)  |
-
----
-
-## ⚙️ Technology Stack
-
-- **Language:** C# (.NET)
-- **UI Framework:** WinForms
-- **CSV Processing:** CsvHelper
-- **Excel Generation:** ClosedXML
-- **PDF → Word Conversion:** Microsoft Word Interop
-
-> ⚠️ **Microsoft Word must be installed** on the system to enable PDF → Word conversion.
+* **CSV to Excel (XLSX)** conversion
+* **PDF to Word (DOCX)** conversion
+* Optional numeric formatting for Excel output
+* Clean, straightforward interface
+* Drag-and-drop file support
+* Windows desktop application built with WinForms
 
 ---
 
-## ⏳ Why Can PDF → Word Conversion Take Longer?
+## Supported Conversions
 
-Converting PDF files into editable Word documents is naturally more complex than many other file conversions.
-
-This application uses **Microsoft Word’s built-in PDF import engine** to ensure:
-- Tables are preserved
-- Images remain intact
-- Page layout is maintained
-- Special characters (including non-English characters) are handled correctly
-
-Because this process relies on Word’s internal system, conversion time may vary depending on file size and content.
-
-👉 This is **not a limitation or bug**, but a **deliberate design choice** to prioritize accuracy and document quality.
+| Source File | Target File |
+| --- | --- |
+| CSV | Excel (.xlsx) |
+| PDF | Word (.docx) |
 
 ---
 
-## 🧪 About the Beta Version
+## Technology Stack
 
-This project is currently in **Beta**.
+* **Language:** C# (.NET)
+* **UI Framework:** WinForms
+* **CSV Processing:** CsvHelper
+* **Excel Generation:** ClosedXML
+* **PDF to Word Conversion:** Microsoft Word Interop
 
-What this means:
-- ✔️ The application is stable and usable
-- ✔️ Core features are complete
-- 🔄 Performance improvements may be introduced
-- 💡 User feedback is welcome and valued
-
-Planned improvements may include:
-- Performance optimizations
-- Additional format support
-- User experience enhancements
+> **Note:** Microsoft Word must be installed on your system for PDF to Word conversion to work.
 
 ---
 
----
+## Why Can PDF to Word Conversion Take Longer?
 
-## 🇹🇷 Türkçe
+Turning a PDF into an editable Word document is inherently more involved than many standard file conversions.
 
-**Donusturucu-FileConverter**, günlük belge dönüştürme ihtiyaçlarını pratik, hızlı ve anlaşılır bir şekilde karşılamak için geliştirilmiş bir **masaüstü dosya dönüştürücü uygulamadır**.
+This tool relies on **Microsoft Word's built-in PDF import engine** so that:
 
-Uygulama şu anda **Beta sürümündedir** ve kullanıcı geri bildirimlerine göre geliştirilmeye devam etmektedir.
+* Tables hold their structure
+* Images stay intact
+* Page layout is preserved
+* Special and non-English characters come through cleanly
 
----
-
-## ✨ Özellikler
-
-- 📄 **CSV → Excel (XLSX)** dönüştürme  
-- 📄 **PDF → Word (DOCX)** dönüştürme  
-- 📊 Excel çıktılarında isteğe bağlı sayısal veri formatlama  
-- 🖱️ Sade ve kullanıcı dostu arayüz  
-- 📁 Sürükle & bırak dosya desteği  
-- 🖥️ Windows masaüstü uygulaması (WinForms)
+Because Word handles the heavy lifting in the background, processing time depends on the size and complexity of the file. This isn't a bug or bottleneck—it's a deliberate choice to keep formatting and document quality intact.
 
 ---
 
-## 🛠️ Desteklenen Dönüşümler
+## About the Beta Version
+
+This release is in **Beta**.
+
+In practical terms:
+
+* The app runs and is ready for everyday use
+* Core features are in place and stable
+* Performance tweaks may still land
+* Feedback and bug reports are always welcome
+
+Upcoming work focuses on:
+
+* Better performance
+* Support for additional formats
+* Smoother day-to-day usability
+
+---
+
+## TR Türkçe
+
+**Donusturucu-FileConverter**, günlük dosya dönüştürme işlerini pratik, sade ve yorucu olmayan bir şekilde halletmek için geliştirdiğim bir **masaüstü uygulamasıdır**.
+
+Proje şu anda **Beta** aşamasında; gelen geri bildirimler ve ihtiyaçlar doğrultusunda gelişmeye devam ediyor.
+
+---
+
+## Özellikler
+
+* **CSV - Excel (XLSX)** dönüştürme
+* **PDF - Word (DOCX)** dönüştürme
+* Excel çıktılarında isteğe bağlı sayısal biçimlendirme
+* Sade, anlaşılır arayüz
+* Sürükle-bırak dosya desteği
+* WinForms tabanlı Windows masaüstü uygulaması
+
+---
+
+## Desteklenen Dönüşümler
 
 | Kaynak Dosya | Hedef Dosya |
-|--------------|--------------|
-| CSV          | Excel (.xlsx)|
-| PDF          | Word (.docx) |
-
-
----
-
-## ⚙️ Teknik Altyapı
-
-- **Dil:** C# (.NET)
-- **Arayüz:** WinForms
-- **CSV İşleme:** CsvHelper
-- **Excel Oluşturma:** ClosedXML
-- **PDF → Word:** Microsoft Word Interop
-
-> ⚠️ PDF → Word dönüşümünün çalışabilmesi için bilgisayarınızda **Microsoft Word yüklü olmalıdır**.
+| --- | --- |
+| CSV | Excel (.xlsx) |
+| PDF | Word (.docx) |
 
 ---
 
-## ⏳ PDF → Word Dönüşümü Neden Biraz Daha Uzun Sürebilir?
+## Teknik Altyapı
 
-PDF dosyalarının Word formatına dönüştürülmesi, teknik olarak daha karmaşık bir işlemdir.
+* **Dil:** C# (.NET)
+* **Arayüz:** WinForms
+* **CSV İşleme:** CsvHelper
+* **Excel Oluşturma:** ClosedXML
+* **PDF - Word:** Microsoft Word Interop
 
-Bu uygulama, PDF → Word dönüşümünde **Microsoft Word’ün kendi içe aktarma altyapısını** kullanır.  
-Bu sayede:
-
-- Tablolar
-- Görseller
-- Sayfa düzeni
-- Türkçe ve özel karakterler
-
-mümkün olan en doğru şekilde korunur.
-
-👉 Ancak bu yöntem, Word’ün sistem altyapısını kullandığı için dosya boyutuna ve içeriğe bağlı olarak dönüşüm süresi biraz uzayabilir.
-
-Bu durum bir hata değildir; **belge kalitesini korumayı önceliklendiren bilinçli bir tercihtir**.
+> **Not:** PDF - Word dönüşümünün çalışması için bilgisayarda **Microsoft Word** yüklü olmalıdır.
 
 ---
 
-## 🧪 Beta Sürüm Hakkında
+## PDF - Word Dönüşümü Neden Biraz Daha Uzun Sürebilir?
 
-Bu proje şu anda **Beta** aşamasındadır.
+PDF dosyalarını düzenlenebilir Word belgelerine çevirmek, pek çok dosya dönüşümüne kıyasla daha zahmetli bir süreçtir.
 
-Bu ne anlama gelir?
-- ✔️ Uygulama çalışır ve kullanılabilir durumdadır
-- ✔️ Temel özellikler stabildir
-- 🔄 Performans iyileştirmeleri yapılabilir
-- 💡 Geri bildirimlere açıktır
+Uygulama, bu işlemde **Microsoft Word'ün kendi PDF içe aktarma motorunu** kullanır. Böylece:
 
-İlerleyen sürümlerde:
-- Performans optimizasyonları
-- Yeni dosya formatı destekleri
-- Kullanıcı deneyimi geliştirmeleri
-  planlanmaktadır.
+* Tablolar
+* Görseller
+* Sayfa düzeni
+* Türkçe ve özel karakterler
+
+mümkün olduğunca bozulmadan korunur.
+
+İşlem arka planda Word üzerinden yürüdüğü için süre, dosyanın boyutuna ve içeriğine göre uzayabilir. Bu durum bir hata değil; hız uğruna belge kalitesinden ödün vermemek için yapılmış bilinçli bir tercih.
+
+---
+
+## Beta Sürüm Hakkında
+
+Uygulama şu an **Beta** sürümünde.
+
+Kısacası:
+
+* Uygulama çalışır durumda ve günlük işlerde kullanılabilir
+* Temel özellikler hazır ve kararlı
+* Zamanla performans iyileştirmeleri gelebilir
+* Görüş ve önerileriniz işime yarar
+
+Önümüzdeki sürümlerde şunlara odaklanmayı planlıyorum:
+
+* Performans iyileştirmeleri
+* Yeni dosya formatı destekleri
+* Kullanım deneyimini daha da akıcı hale getirmek
